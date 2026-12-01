@@ -470,3 +470,13 @@ button {
     box-shadow: var(--shadow-md);
     color: var(--light);
 }
+/*  contacto thanks  */
+
+#contactothanksh1 {
+    font-size: var(--fs-5xl);
+}
+#contactothanksp {
+    display: flex;
+    font-size: var(--fs-base);
+    justify-content: center;
+}
